@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-01 06:14:33,http://mtayeh.ottb.xyz/live/774710333494/659822672281/58615.ts
+2026-12-01 18:20:32,http://mtayeh.ottb.xyz/live/774710333494/659822672281/58615.ts
 
 📺央视频道,#genre#
 CCTV-4,http://mtayeh.ottb.xyz/live/774710333494/659822672281/58615.ts
@@ -22,10 +22,9 @@ CETV-4,http://39.77.24.223:4002/rtp/239.253.254.116:8000
 第一剧场,http://60.4.28.14:8077/rtp/239.253.93.138:6428
 风云剧场,http://60.4.28.14:8077/rtp/239.253.93.251:6429
 女性时尚,http://124.112.240.242:4022/rtp/238.1.79.55:4576
-高尔夫网球,http://caonima.898757.xyz/l/MKxwV7DSCYzkvDt7AH8HRF5DGeB44UrSdybIA_cTmSLaj7L_NG9gv4ZpfqORctOX/play
 高尔夫网球,http://124.112.189.52:4022/rtp/238.1.79.58:4600
 高尔夫网球,http://124.112.240.242:4022/rtp/238.1.79.58:4600
-兵器科技,http://60.4.28.14:8077/rtp/239.253.93.47:6435
+高尔夫网球,http://caonima.898757.xyz/l/MKxwV7DSCYzkvDt7AH8HRF5DGeB44UrSdybIA_cTmSLaj7L_NG9gv4ZpfqORctOX/play
 
 📡卫视频道,#genre#
 广东卫视,http://74.91.26.218:82/live/gdwshd.m3u8
@@ -42,9 +41,9 @@ CETV-4,http://39.77.24.223:4002/rtp/239.253.254.116:8000
 辽宁卫视,http://sagrad.org:8181/3m1080p/lnws.m3u8
 内蒙古卫视,http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
 陕西卫视,http://sagrad.org:8181/3m1080p/snws.m3u8
-四川卫视,http://198.204.228.26/live/scws4k.m3u8
 四川卫视,http://49.66.187.254:60001/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
 四川卫视,http://60.4.28.14:8077/rtp/239.253.92.16:6043
+四川卫视,http://198.204.228.26/live/scws4k.m3u8
 深圳卫视,http://74.91.26.218:82/live/szwshd.m3u8
 西藏卫视,http://38.75.136.137:98/gslb/dsdqpub/xzws.m3u8?auth=testpub
 
@@ -70,8 +69,8 @@ CHC高清电影,rtsp://115.153.230.145/PLTV/88888888/224/3221226990/86128784.smi
 CHC高清电影,rtsp://115.153.222.112:554/PLTV/88888888/224/3221226990/86128784.smil
 淘剧场,http://qqdwtypm.f3322.org:64022/rtp/239.3.1.95:8001
 淘娱乐,http://qqdwtypm.f3322.org:64022/rtp/239.3.1.100:8001
-NewTV惊悚悬疑,https://live.264788.xyz/channel/newtvjingsongxuanyi?streamid=082a2e30e260e629bde8f58d4861bee0&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 NewTV惊悚悬疑,https://live.264788.xyz/channel/newtvjingsongxuanyi?streamid=cefe64289cde2680e596ee3c1c6a4bf2&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+NewTV惊悚悬疑,https://live.264788.xyz/channel/newtvjingsongxuanyi?streamid=082a2e30e260e629bde8f58d4861bee0&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 靖天戏剧,http://zby.lskk.top/cdnlive.php?mode=play&id=7523f262f2a702630ac401b50879c11c&token=wUJLMUpsYJOdEdkpd5OwyC27t69vzy3W
 
 🏀体育频道,#genre#
